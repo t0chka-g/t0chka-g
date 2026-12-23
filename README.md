@@ -31,4 +31,4 @@
 - Data Parsing: Scrapy, Playwright, Selenium, Requests
 
 
-![CodeWars]([https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://www.codewars.com/users/t0chka-g/badges/large))
+![https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://www.codewars.com/users/t0chka-g/badges/large)
